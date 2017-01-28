@@ -109,9 +109,11 @@ http://www.intro.dvc-icta.nl/SpeurtochtApi/web
     }]
 
 ***/locationuser/{user_id}*** 			gefilterd op specifieke user
+    
     zie /locationuser
 
 ***/locationuser/{user_id}/{quest_id}*** 		gefilterd op specifieke user en specifieke quest
+   
     zie /locationuser
 
 ***/koppeltochtuser*** 			informatie over alle users welke tocht is gestart
