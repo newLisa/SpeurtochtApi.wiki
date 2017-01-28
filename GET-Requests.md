@@ -113,3 +113,25 @@ http://www.intro.dvc-icta.nl/SpeurtochtApi/web
 
 ***/locationuser/{user_id}/{quest_id}*** 		gefilterd op specifieke user en specifieke quest
     zie /locationuser
+
+***/koppeltochtuser*** 			informatie over alle users welke tocht is gestart
+
+    "id": 1,
+    "tocht_id": 1,
+    "user_id": 3,
+    "started_bool": true,
+    "finished_bool": false,
+    "user": 
+    [{
+        "id": 3,
+        "name": "michael",
+        "pin": 0
+    }],
+    "quest": 
+    [{
+        "id": 1,
+        "naam": "Speurtocht 112",
+        "opleiding": "Ict",
+        "informatie": "ict 1ste jaars speurtocht",
+        "is_deleted": false
+    }]
