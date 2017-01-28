@@ -53,7 +53,7 @@ http://www.intro.dvc-icta.nl/SpeurtochtApi/web
 
     zie /vraag
 
-***/highscores***			informatie over alle highscores van alle users op alle questen
+***/highscores***			informatie over alle highscores van ***alle*** users op ***alle*** questen
 
     "id": 1,
     "score": 2300,
@@ -67,11 +67,11 @@ http://www.intro.dvc-icta.nl/SpeurtochtApi/web
         "pin": 0
     }]
     
-***/highscores/{quest_id}***	informatie over alle highscores van alle users op een enkele quest
+***/highscores/{quest_id}***	informatie over alle highscores van ***alle*** users op een ***enkele*** quest
 
     zie /highscores
 
-***/highscores/{quest_id}/{user_id}***	informatie over alle highscores van een enkele user op een 					enkele quest
+***/highscores/{quest_id}/{user_id}***	informatie over alle highscores van een ***enkele*** user op een 					***enkele*** quest
 
     zie /highscores
 
