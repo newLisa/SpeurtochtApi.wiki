@@ -9,11 +9,9 @@ http://www.intro.dvc-icta.nl/SpeurtochtApi/web
 
 ***/user/{id}***		informatie over een enkele user
 
-    "id": 3,
-    "name": "michael",
-    "pin": 0
+    zie /user
 
-***/speurocht***		informatie over alle speurtochten
+***/speurtocht***		informatie over alle speurtochten
 
     "id": 1,
     "naam": "Speurtocht 112",
@@ -21,13 +19,9 @@ http://www.intro.dvc-icta.nl/SpeurtochtApi/web
     "informatie": "ict 1ste jaars speurtocht",
     "is_deleted": false
 
-***/speurocht/{id}***	informatie over een enkele speurtocht
+***/speurtocht/{id}***	informatie over een enkele speurtocht
 
-    "id": 1,
-    "naam": "Speurtocht 112",
-    "opleiding": "Ict",
-    "informatie": "ict 1ste jaars speurtocht",
-    "is_deleted": false
+    zie /speurtocht
 
 ***/marker***		informatie over alle markers
 
@@ -42,14 +36,7 @@ http://www.intro.dvc-icta.nl/SpeurtochtApi/web
 
 ***/marker/{id}***			informatie over een enkele speurtocht
 
-    "id": 1,
-    "name": "Hoofdingang",
-    "latitude": 51.7986,
-    "longitude":  4.68061,
-    "info": "hier bevind zich de hoofdingang van Da Vinci",
-    "question_id": 2,
-    "is_qr": false,
-    "is_visible": true
+    zie /marker
 
 ***/vraag***				informatie over alle vragen
 
@@ -64,14 +51,7 @@ http://www.intro.dvc-icta.nl/SpeurtochtApi/web
 
 ***/vraag/{id}***			informatie over een enkele vraag
 
-    "id": 1,
-    "vraag": "hoe heet deze mooie school?",
-    "answer_1": "Da Vinci",
-    "answer_2": "Albeda",
-    "answer_3": "Zadkine",
-    "answer_4": "In Holland",
-    "correct_answer": "Da Vinci",
-    "points": 100
+    zie /vraag
 
 ***/highscores***			informatie over alle highscores van alle users op alle questen
 
@@ -89,31 +69,11 @@ http://www.intro.dvc-icta.nl/SpeurtochtApi/web
     
 ***/highscores/{quest_id}***	informatie over alle highscores van alle users op een enkele quest
 
-    "id": 1,
-    "score": 2300,
-    "user_id": 3,
-    "quest_id": 1,
-    "markers_completed": 0,
-    "user": 
-    [{
-        "id": 3,
-        "name": "michael",
-        "pin": 0
-    }]
+    zie /highscores
 
 ***/highscores/{quest_id}/{user_id}***	informatie over alle highscores van een enkele user op een 					enkele quest
 
-    "id": 1,
-    "score": 2300,
-    "user_id": 3,
-    "quest_id": 1,
-    "markers_completed": 0,
-    "user": 
-    [{
-        "id": 3,
-        "name": "michael",
-        "pin": 0
-    }]
+    zie /highscores
 
 ***/locationuser*** 		alle informatie over welke users, op welke quest, welke locaties bezocht 				hebben
 
